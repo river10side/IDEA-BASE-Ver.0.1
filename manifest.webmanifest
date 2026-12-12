@@ -1,0 +1,10 @@
+{
+  "name": "IDEA BASE - Personal Idea Library",
+  "short_name": "IDEA BASE",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f6fa",
+  "theme_color": "#172033",
+  "lang": "ja",
+  "icons": []
+}
